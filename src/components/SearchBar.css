@@ -1,0 +1,75 @@
+/* ---- SearchBar ---- */
+.searchbar-wrapper {
+  margin-bottom: 1rem;
+}
+
+.searchbar-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchbar-icon {
+  position: absolute;
+  left: 1rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 1.1rem;
+  color: var(--text-accent);
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.searchbar-input {
+  width: 100%;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-dim);
+  border-radius: 6px;
+  padding: 0.85rem 3rem 0.85rem 2.75rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  letter-spacing: 0.04em;
+}
+
+.searchbar-input::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.6;
+}
+
+.searchbar-input:focus {
+  border-color: var(--border-glow);
+  box-shadow: 0 0 0 1px rgba(0, 255, 224, 0.15), 0 0 20px rgba(0, 255, 224, 0.08);
+}
+
+.searchbar-clear {
+  position: absolute;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: color 0.15s, background 0.15s;
+  font-family: 'Share Tech Mono', monospace;
+  line-height: 1;
+}
+
+.searchbar-clear:hover {
+  color: var(--text-danger);
+  background: rgba(255, 77, 109, 0.08);
+}
+
+.searchbar-hint {
+  margin-top: 0.4rem;
+  padding-left: 0.25rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  opacity: 0.4;
+  letter-spacing: 0.1em;
+}

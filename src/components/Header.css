@@ -1,0 +1,148 @@
+/* ---- Header ---- */
+.header {
+  background-color: var(--bg-secondary);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(0, 255, 224, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.header-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Logo */
+.header-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.logo-text {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--border-glow);
+  letter-spacing: 0.05em;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.1em;
+  text-shadow: 0 0 20px rgba(0, 255, 224, 0.5), 0 0 40px rgba(0, 255, 224, 0.2);
+}
+
+.logo-bracket {
+  color: rgba(0, 255, 224, 0.5);
+  font-size: 2rem;
+}
+
+.logo-name {
+  color: var(--border-glow);
+}
+
+.logo-cursor {
+  display: inline-block;
+  color: var(--border-glow);
+  animation: blink 1.1s step-end infinite;
+  margin-left: 2px;
+  font-size: 2rem;
+}
+
+.logo-tagline {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.08em;
+  padding-left: 0.2rem;
+}
+
+/* Status bar */
+.header-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border-dim);
+  border-radius: 4px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.status-dot {
+  font-size: 0.6rem;
+  color: #00ff88;
+  text-shadow: 0 0 8px #00ff88;
+  animation: blink 2s ease-in-out infinite;
+}
+
+.status-secure {
+  color: #00ff88;
+}
+
+.status-label {
+  color: var(--text-secondary);
+}
+
+.status-value {
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.status-version {
+  color: var(--text-secondary);
+}
+
+.status-divider {
+  color: var(--border-dim);
+  user-select: none;
+}
+
+/* Glow line */
+.header-glow-line {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 255, 224, 0.4) 20%,
+    rgba(0, 255, 224, 0.6) 50%,
+    rgba(0, 255, 224, 0.4) 80%,
+    transparent
+  );
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .logo-text {
+    font-size: 1.8rem;
+  }
+
+  .header-status {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 0.72rem;
+    gap: 0.5rem;
+    padding: 0.4rem 0.75rem;
+  }
+}
